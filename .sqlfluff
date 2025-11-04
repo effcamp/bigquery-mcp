@@ -1,0 +1,56 @@
+[sqlfluff]
+# SQL dialect
+dialect = bigquery
+
+# Templater (placeholder for BigQuery parameter syntax)
+templater = placeholder
+
+# Line length (moved from rules section)
+max_line_length = 120
+
+# Template variable style (matches BigQuery @param syntax and {project_id} style)
+[sqlfluff:templater:placeholder]
+param_style = colon
+my_param_regex = (@\w+|\{\w+\})
+
+# Indentation settings
+[sqlfluff:indentation]
+indent_unit = space
+tab_space_size = 4
+
+# Rules
+[sqlfluff:rules]
+
+# Capitalization
+[sqlfluff:rules:capitalisation.keywords]
+capitalisation_policy = upper
+
+[sqlfluff:rules:capitalisation.functions]
+extended_capitalisation_policy = upper
+
+[sqlfluff:rules:capitalisation.literals]
+capitalisation_policy = upper
+
+# Layout
+[sqlfluff:rules:layout.long_lines]
+ignore_comment_lines = true
+
+# Aliasing - be more lenient
+[sqlfluff:rules:aliasing.table]
+aliasing = implicit
+
+[sqlfluff:rules:aliasing.column]
+aliasing = explicit
+
+# Column order - disable this rule (can be too strict)
+[sqlfluff:rules:structure.column_order]
+ignore_selected_order = true
+
+# Order by - allow mixed order specifications
+[sqlfluff:rules:ambiguous.order_by]
+# Disabled as we often want some columns with explicit DESC/ASC and some default
+ignore = true
+
+# Allow special characters in identifiers (BigQuery uses backticks)
+[sqlfluff:rules:references.special_chars]
+ignore_words = none

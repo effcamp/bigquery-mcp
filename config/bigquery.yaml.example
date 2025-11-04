@@ -1,0 +1,33 @@
+# Base configuration (used if no environment specified)
+project_id: "your-gcp-project-id"
+dataset_id: "your-default-dataset"
+credentials_path: null
+location: "US"
+max_results: 1000
+
+# Environment mappings (optional)
+# When configured, users can specify which environment to query without restarting
+# The LLM will see these as available options in the tool parameters
+environments:
+  dev:
+    project_id: "your-dev-project-id"
+    dataset_id: "dev_dataset"
+  qa:
+    project_id: "your-qa-project-id"
+    dataset_id: "qa_dataset"
+  alpha:
+    project_id: "your-alpha-project-id"
+    dataset_id: "alpha_dataset"
+  beta:
+    project_id: "your-beta-project-id"
+    dataset_id: "beta_dataset"
+  omega:
+    project_id: "your-omega-project-id"
+    dataset_id: "omega_dataset"
+  prod:
+    project_id: "your-prod-project-id"
+    dataset_id: "prod_dataset"
+
+# Default environment to use when not specified (optional)
+# Users can override this on a per-query basis
+default_environment: "alpha"

@@ -1,0 +1,20 @@
+id: monthly_revenue_by_category
+name: Monthly Revenue by Category
+description: |
+  Break down monthly revenue by product/service category to identify top performers
+  and trends over time.
+category: reporting
+tags:
+  - reporting
+  - revenue
+  - monthly
+  - categories
+parameters:
+  - name: start_month
+    type: DATE
+    description: Start month for report (first day of month, YYYY-MM-01)
+    required: true
+  - name: end_month
+    type: DATE
+    description: End month for report (first day of month, YYYY-MM-01)
+    required: true

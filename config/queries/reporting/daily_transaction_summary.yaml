@@ -1,0 +1,16 @@
+id: daily_transaction_summary
+name: Daily Transaction Summary
+description: |
+  Generate a daily summary of all transactions including volume, value, and success rates.
+  Useful for daily operational reports and trend analysis.
+category: reporting
+tags:
+  - reporting
+  - transactions
+  - daily
+  - metrics
+parameters:
+  - name: report_date
+    type: DATE
+    description: Date to generate report for (YYYY-MM-DD)
+    required: true

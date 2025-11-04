@@ -1,0 +1,21 @@
+id: wallet_balance_reconciliation
+name: Wallet Balance Reconciliation
+description: |
+  Reconcile wallet balances by comparing the sum of transactions against the current wallet balance.
+  Identifies wallets where the transaction history doesn't match the reported balance.
+category: reconciliation
+tags:
+  - reconciliation
+  - wallet
+  - balance
+  - transactions
+parameters:
+  - name: as_of_date
+    type: DATE
+    description: Date to check balances as of (YYYY-MM-DD)
+    required: true
+  - name: wallet_type
+    type: STRING
+    description: Type of wallet to check (e.g., 'customer', 'merchant', 'all')
+    required: false
+    default: "all"

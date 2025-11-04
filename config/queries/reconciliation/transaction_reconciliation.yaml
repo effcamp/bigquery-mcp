@@ -1,0 +1,25 @@
+id: transaction_reconciliation
+name: Transaction Reconciliation
+description: |
+  Match transactions between internal system and external payment processor to identify
+  unmatched or failed transactions that need investigation.
+category: reconciliation
+tags:
+  - reconciliation
+  - transactions
+  - payments
+  - matching
+parameters:
+  - name: start_date
+    type: DATE
+    description: Start date for transaction period (YYYY-MM-DD)
+    required: true
+  - name: end_date
+    type: DATE
+    description: End date for transaction period (YYYY-MM-DD)
+    required: true
+  - name: payment_processor
+    type: STRING
+    description: Payment processor to reconcile (e.g., 'stripe', 'paypal', 'all')
+    required: false
+    default: "all"

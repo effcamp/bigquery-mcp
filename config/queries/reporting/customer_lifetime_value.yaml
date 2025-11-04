@@ -1,0 +1,22 @@
+id: customer_lifetime_value
+name: Customer Lifetime Value Report
+description: |
+  Calculate customer lifetime value metrics including total spend, transaction count,
+  average order value, and customer tenure.
+category: reporting
+tags:
+  - reporting
+  - customers
+  - ltv
+  - analytics
+parameters:
+  - name: min_transaction_count
+    type: INT64
+    description: Minimum number of transactions to include customer
+    required: false
+    default: 1
+  - name: top_n
+    type: INT64
+    description: Return only top N customers by LTV
+    required: false
+    default: 100

@@ -1,0 +1,25 @@
+id: account_balance_reconciliation
+name: Account Balance Reconciliation
+description: |
+  Compare account balances between internal system and external records to identify discrepancies.
+  This query joins internal account balances with external balance snapshots and highlights differences.
+category: reconciliation
+tags:
+  - reconciliation
+  - accounting
+  - balance
+  - audit
+parameters:
+  - name: start_date
+    type: DATE
+    description: Start date for reconciliation period (YYYY-MM-DD)
+    required: true
+  - name: end_date
+    type: DATE
+    description: End date for reconciliation period (YYYY-MM-DD)
+    required: true
+  - name: min_discrepancy
+    type: FLOAT64
+    description: Minimum discrepancy amount to report (default 0.01)
+    required: false
+    default: 0.01
